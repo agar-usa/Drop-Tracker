@@ -1,5 +1,4 @@
-// CoD Zombies Drop Tracker v1.2
-// Simple GUI that allows the player to track their drops
+// v1.3
 
 import javax.swing.*;
 import java.awt.*;
